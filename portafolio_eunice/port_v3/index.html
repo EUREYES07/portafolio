@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio Profesional de Eunice Reyes - Desarrolladora Web Frontend.">
+    <title>Eunice Reyes | Portafolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#inicio" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-terminal"></i></span>
+                <span class="logo-text">EUNICE <em>REYES</em></span>
+            </a>
+            <nav class="navbar" id="navbar">
+                <ul class="nav-links">
+                    <li><a href="#inicio"      class="nav-link active">Inicio</a></li>
+                    <li><a href="#sobre-mi"    class="nav-link">Sobre Mí</a></li>
+                    <li><a href="#proyectos"   class="nav-link">Proyectos</a></li>
+                    <li><a href="#experiencia" class="nav-link">Experiencia</a></li>
+                    <li><a href="#contacto"    class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Cambiar tema">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Abrir menú">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="inicio" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="badge"><span class="badge-dot"></span>Disponible para trabajar</span>
+                    <h1 class="hero-title"><span class="highlight-text">Eunice Reyes</span></h1>
+                    <h2 class="hero-subtitle">Desarrolladora Web Frontend</h2>
+                    <p class="hero-description">
+                        Especializada en crear experiencias digitales interactivas, accesibles y de alto rendimiento utilizando HTML5, CSS3 moderno y JavaScript. Me encanta transformar diseños en interfaces fluidas.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#proyectos" class="btn btn-primary">Ver Proyectos <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#contacto" class="btn btn-secondary">Contáctame</a>
+                    </div>
+                </div>
+                <div class="hero-image-container">
+                    <div class="image-wrapper">
+                        <img src="assets/curriculum.JPG" alt="Eunice Reyes" class="hero-avatar">
+                    </div>
+                    <div class="chips-row">
+                        <div class="floating-card card-html">
+                            <i class="fa-brands fa-html5"></i>
+                            <div>
+                                <span class="card-title">Semántica</span>
+                                <span class="card-sub">SEO &amp; Accesibilidad</span>
+                            </div>
+                        </div>
+                        <div class="floating-card card-css">
+                            <i class="fa-brands fa-css3-alt"></i>
+                            <div>
+                                <span class="card-title">Flex &amp; Grid</span>
+                                <span class="card-sub">Maquetación Avanzada</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre-mi" class="about-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Conóceme</span>
+                    <h2 class="section-title">Sobre Mí</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="about-bento">
+                    <div class="about-card bio-card">
+                        <div class="bio-top">
+                            <div class="bio-avatar-wrap">
+                                <img src="assets/curriculum.JPG" alt="Eunice Reyes" class="bio-avatar">
+                            </div>
+                            <div class="bio-headline">
+                                <h3>Apasionada por la maquetación web y el diseño interactivo.</h3>
+                                <p>Especializada en HTML5, CSS3 y JavaScript. Transformo diseños en interfaces fluidas y accesibles de alto rendimiento.</p>
+                            </div>
+                        </div>
+                        <div class="bio-info-chips">
+                            <div class="info-chip">
+                                <i class="fa-solid fa-envelope"></i>
+                                <span>reyeseunice306@gmail.com</span>
+                            </div>
+                            <div class="info-chip">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <span>Cuscatancingo, San Salvador</span>
+                            </div>
+                        </div>
+                        <a href="./assets/CV_KATHERINE_MENDEZ_2026.pdf" class="btn btn-primary" download>
+                            <i class="fa-solid fa-download"></i> Descargar CV
+                        </a>
+                    </div>
+                    <div class="about-card skills-card">
+                        <h3>Habilidades</h3>
+                        <div class="skills-icon-grid">
+                            <div class="skill-icon-item"><i class="fa-brands fa-html5"></i><span>HTML5</span></div>
+                            <div class="skill-icon-item"><i class="fa-brands fa-css3-alt"></i><span>CSS3</span></div>
+                            <div class="skill-icon-item"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
+                            <div class="skill-icon-item"><i class="fa-brands fa-react"></i><span>React</span></div>
+                            <div class="skill-icon-item"><i class="fa-brands fa-bootstrap"></i><span>Bootstrap</span></div>
+                            <div class="skill-icon-item"><i class="fa-solid fa-wind"></i><span>Tailwind</span></div>
+                            <div class="skill-icon-item"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
+                            <div class="skill-icon-item"><i class="fa-brands fa-github"></i><span>GitHub</span></div>
+                            <div class="skill-icon-item"><i class="fa-solid fa-mobile-screen-button"></i><span>Responsive</span></div>
+                        </div>
+                    </div>
+                    <div class="about-card quote-card">
+                        <i class="fa-solid fa-code quote-icon"></i>
+                        <p>"El buen código no solo funciona, también comunica."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="proyectos" class="projects-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Mi Trabajo</span>
+                    <h2 class="section-title">Proyectos Destacados</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="projects-grid">
+                    <!-- <article class="project-card">
+                        <div class="project-img-wrapper">
+                            <div class="project-tags-overlay">
+                                <span>HTML5</span><span>CSS Grid</span><span>JS ES6</span><span>Chart.js</span>
+                            </div>
+                            <img src="assets/project1.png" alt="Dashboard Analítico" class="project-img">
+                            <div class="project-overlay">
+                                <div class="overlay-links">
+                                    <a href="#" class="project-link-btn" target="_blank" rel="noopener" aria-label="Ver Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                    <a href="#" class="project-link-btn" target="_blank" rel="noopener" aria-label="Ver Repositorio"><i class="fa-brands fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">Aplicación Web</span>
+                            <h3 class="project-title">Dashboard Analítico</h3>
+                            <p class="project-description">Panel de administración interactivo con visualización de datos en tiempo real y diseño responsivo.</p>
+                            <div class="project-footer-links">
+                                <a href="#" class="project-text-link"><i class="fa-brands fa-github"></i> Repositorio</a>
+                                <a href="#" class="project-text-link accent"><i class="fa-solid fa-arrow-up-right-from-square"></i> Ver Demo</a>
+                            </div>
+                        </div>
+                    </article> -->
+                    <article class="project-card">
+                        <div class="project-img-wrapper">
+                            <div class="project-tags-overlay">
+                                <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                            </div>
+                            <img src="./assets/tarjeta-presentacion.jpeg" alt="Landing Page Creativa" class="project-img">
+                            <div class="project-overlay">
+                                <div class="overlay-links">
+                                    <a href="./assets/tarjeta-presentacion.jpeg" class="project-link-btn" target="_blank" rel="noopener" aria-label="Ver Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                    <a href="#" class="project-link-btn" target="_blank" rel="noopener" aria-label="Ver Repositorio"><i class="fa-brands fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">Tarjeta</span>
+                            <h3 class="project-title">Tarjeta de presentación creativa</h3>
+                            <p class="project-description">Tarjeta con botones creativos y tailwind moderno que integra creatividad.</p>
+                            <div class="project-footer-links">
+                                <a href="#" class="project-text-link"><i class="fa-brands fa-github"></i> Repositorio</a>
+                                <a href="./assets/tarjeta-presentacion.jpeg" class="project-text-link accent" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Ver Demo</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-img-wrapper">
+                            <div class="project-tags-overlay">
+                                <span>HTML5</span><span>CSS Grid</span><span>JS Vanilla</span>
+                            </div>
+                            <img src="./assets/mockup-barberia.jpeg" alt="Sistema de Reservas" class="project-img">
+                            <div class="project-overlay">
+                                <div class="overlay-links">
+                                    <a href="./assets/mockup-barberia.jpeg" class="project-link-btn" target="_blank" rel="noopener" aria-label="Ver Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                    <a href="https://github.com/EUREYES07/rustic-barberia.git" class="project-link-btn" target="_blank" rel="noopener" aria-label="Ver Repositorio"><i class="fa-brands fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">Pàgina Web</span>
+                            <h3 class="project-title">Sistema de Reservas</h3>
+                            <p class="project-description">Sistema de citas para una barbería en línea con selector de fecha y hora para mayor seguridad.</p>
+                            <div class="project-footer-links">
+                                <a href="https://github.com/EUREYES07/rustic-barberia.git" class="project-text-link" target="_blank"><i class="fa-brands fa-github"></i> Repositorio</a>
+                                <a href="./assets/mockup-barberia.jpeg" class="project-text-link accent"><i class="fa-solid fa-arrow-up-right-from-square"></i> Ver Demo</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="experiencia" class="experience-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Trayectoria</span>
+                    <h2 class="section-title">Experiencia y Educación</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="exp-track">
+                    <div class="exp-card">
+                        <div class="exp-top">
+                            <span class="exp-icon"><i class="fa-solid fa-laptop-code"></i></span>
+                            <span class="exp-year">2025 - Presente</span>
+                        </div>
+                        <h3>Desarrollo Web Frontend</h3>
+                        <p class="exp-place"><i class="fa-solid fa-building"></i> Bootcamp / Formación Continua</p>
+                        <p class="exp-desc">HTML5 semántico, CSS Grid, Flexbox y control de versiones con Git y GitHub.</p>
+                        <span class="exp-tag edu">Educación</span>
+                    </div>
+                    <div class="exp-card">
+                        <div class="exp-top">
+                            <span class="exp-icon"><i class="fa-solid fa-book-open"></i></span>
+                            <span class="exp-year">2023 - 2024</span>
+                        </div>
+                        <h3>Ingeniería en Sistemas</h3>
+                        <p class="exp-place"><i class="fa-solid fa-building"></i> Universidad Tecnológica de El Salvador</p>
+                        <p class="exp-desc">Fundamentos de programación, bases de datos y desarrollo de software.</p>
+                        <span class="exp-tag edu">Educación</span>
+                    </div>
+                    <div class="exp-card">
+                        <div class="exp-top">
+                            <span class="exp-icon"><i class="fa-solid fa-headset"></i></span>
+                            <span class="exp-year">2020 - 2024</span>
+                        </div>
+                        <h3>Atención al Cliente &amp; Back Office</h3>
+                        <p class="exp-place"><i class="fa-solid fa-building"></i> Talk Americas — RA SOLUTIONS</p>
+                        <p class="exp-desc">Validación de datos, reclutamiento de RRHH y agente de ventas durante 3 años.</p>
+                        <span class="exp-tag work">Laboral</span>
+                    </div>
+                    <div class="exp-card">
+                        <div class="exp-top">
+                            <span class="exp-icon"><i class="fa-solid fa-briefcase-medical"></i></span>
+                            <span class="exp-year">2024 - 2025</span>
+                        </div>
+                        <h3>Dependiente de Farmacia</h3>
+                        <p class="exp-place"><i class="fa-solid fa-building"></i> Farmacias Europeas SA de CV</p>
+                        <p class="exp-desc">Atención directa al cliente y manejo de inventario, caja chica, manejo de programas con seguros médicos durante 11 meses.</p>
+                        <span class="exp-tag work">Laboral</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Hablemos</span>
+                    <h2 class="section-title">Contacto</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="contact-bento">
+                    <div class="contact-card headline-card">
+                        <h3>¿Tienes un proyecto en mente?</h3>
+                        <p>Estoy disponible para proyectos freelance, colaboraciones u oportunidad laboral. ¡Escríbeme!</p>
+                        <div class="social-links">
+                            <a href="https://github.com/EUREYES07" class="social-btn" aria-label="GitHub" target="_blank"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" class="social-btn social-btn-x" aria-label="Twitter / X"><i class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="contact-card method-card">
+                        <div class="method-item">
+                            <span class="method-icon"><i class="fa-solid fa-envelope"></i></span>
+                            <div>
+                                <strong>Email</strong>
+                                <span>reyeseunice306@gmail.com</span>
+                            </div>
+                        </div>
+                        <div class="method-item">
+                            <span class="method-icon"><i class="fa-brands fa-linkedin-in"></i></span>
+                            <div>
+                                <strong>LinkedIn</strong>
+                                <span>linkedin.com/in/eunicereyes</span>
+                            </div>
+                        </div>
+                        <div class="method-item">
+                            <span class="method-icon"><i class="fa-brands fa-github"></i></span>
+                            <div>
+                                <strong>GitHub</strong>
+                                <span>github.com/EUREYES07</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-card form-card">
+                        <form id="contact-form" class="contact-form" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Nombre</label>
+                                    <input type="text" id="name" name="name" required placeholder="Tu nombre">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Correo</label>
+                                    <input type="email" id="email" name="email" required placeholder="email@ejemplo.com">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Mensaje</label>
+                                <textarea id="message" name="message" rows="4" required placeholder="¿En qué puedo ayudarte?"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Enviar Mensaje <i class="fa-solid fa-paper-plane"></i></button>
+                            <div id="form-status" class="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Eunice Reyes. Todos los derechos reservados.</p>
+            <div class="footer-socials">
+                <a href="https://github.com/EUREYES07" aria-label="GitHub" target="_blank"><i class="fa-brands fa-github"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Twitter / X" class="footer-social-x"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
